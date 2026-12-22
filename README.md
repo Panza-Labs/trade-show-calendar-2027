@@ -1,7 +1,7 @@
 # 2027 US trade show calendar
 
 45 US trade shows in 2027 with their dates. Each row also gives the day to send first meeting requests.
-Each date was read on the organizer's own website on December 19, 2026.
+Each date was read on the organizer's own website on December 21, 2026.
 
 See it on the web at https://panzalabs.com/floorboss/guides/show-calendar-2027/
 
